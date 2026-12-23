@@ -1,0 +1,10 @@
+{
+  "name": "とけいの まち",
+  "short_name": "とけいの まち",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#7cc8f2",
+  "theme_color": "#7cc8f2",
+  "icons": [{ "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }]
+}
